@@ -3,7 +3,7 @@
   "plugins": [
     {
       "kind": "host-adapter",
-      "id": "zerofoil.randomly",
+      "id": "randomly",
       "name": "Randomly",
       "version": "1.0.0",
       "description": "",
@@ -14,9 +14,9 @@
       ],
       "arcApiVersion": 1,
       "minArcStudioVersion": "2026.1.1-nightly.11",
-      "commit": "c5bdde301c7d80529fccb7bb2bdfeb14fa8a2ff143ea722eb0e009004ba11de4",
+      "commit": "50dfb7145614bafb1e5c33a3d48956c420385c20ff0e5773e4bb1b2c9c97863d",
       "path": "adapters/randomly/arc-plugin.json",
-      "sha256": "7df4a7ff8b85d9c35aef9c216e687e232cffa235689909c0f40fb616de3b4d57",
+      "sha256": "0de3e1154f81479d355536727da9b1023632ed0684362c501f5e887e11510b86",
       "runtimeSha256": "013cad4920751201ed12c3a92b641d3660d785ca25466e32f53e7bf4e41b1dca",
       "nodeTypes": [
         "zerofoil.randomly.random"
