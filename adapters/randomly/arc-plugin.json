@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "host-adapter",
-  "id": "zerofoil.randomly",
+  "id": "randomly",
   "name": "Randomly",
   "version": "1.0.0",
   "minArcStudioVersion": "2026.1.1-nightly.11",
