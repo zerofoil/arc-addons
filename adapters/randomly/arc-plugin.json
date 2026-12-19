@@ -36,7 +36,13 @@
       "notice": "y"
     }
   ],
-  "permissions": [],
+  "permissions": [
+    {
+      "id": "randomly.use",
+      "name": "Use",
+      "description": "None"
+    }
+  ],
   "settingsSchema": [],
   "nodes": [
     {
