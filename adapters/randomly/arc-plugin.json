@@ -9,9 +9,7 @@
   "author": "zerofoil",
   "license": "MIT",
   "tags": [
-    "database",
-    "mongodb",
-    "storage"
+    "random"
   ],
   "repositoryUrl": "https://github.com/zerofoil/arc-addons",
   "sourceUrl": "https://github.com/zerofoil/arc-addons/tree/main/adapters/randomly",
@@ -25,39 +23,29 @@
     "files": [
       "LICENSE"
     ],
-    "dependencies": {
-      
-    },
-    "environment": [
-    
-    ],
-    "runtimeConfig": {
-        
-    }
+    "dependencies": {},
+    "environment": [],
+    "runtimeConfig": {}
   },
   "thirdPartyNotices": [
     {
-      "name": "MongoDB Node.js Driver",
+      "name": "r",
       "version": "7.10.1",
       "license": "Apache-2.0",
-      "sourceUrl": "https://github.com/mongodb/node-mongodb-native/blob/main/LICENSE.md",
-      "notice": "MongoDB Node.js Driver is distributed under the Apache License 2.0."
+      "sourceUrl": "https://github.com/.../LICENSE.md",
+      "notice": "y"
     }
   ],
-  "permissions": [
-    
-  ],
-  "settingsSchema": [
-   
-  ],
+  "permissions": [],
+  "settingsSchema": [],
   "nodes": [
     {
-      "type": "arc.mongodb.list-collections",
-      "requiredPermission": "mongodb.read",
-      "label": "List Collections",
-      "category": "MongoDB",
-      "description": "List collection names in the selected database.",
-      "color": "#36a981",
+      "type": "zerofoil.randomly.random",
+      "requiredPermission": "",
+      "label": "Random Integer",
+      "category": "Randomly",
+      "description": "Generates a random number within an interval.",
+      "color": "#676767",
       "inputs": [
         {
           "id": "exec",
@@ -65,10 +53,16 @@
           "type": "exec"
         },
         {
-          "id": "database",
-          "label": "Database (must match project setting)",
-          "type": "string",
-          "defaultValue": ""
+          "id": "from",
+          "label": "From",
+          "type": "number",
+          "defaultValue": "0"
+        },
+        {
+          "id": "to",
+          "label": "To",
+          "type": "number",
+          "defaultValue": "1"
         }
       ],
       "outputs": [
@@ -78,20 +72,13 @@
           "type": "exec"
         },
         {
-          "id": "collections",
-          "label": "Collections (JSON)",
-          "type": "string"
-        },
-        {
-          "id": "count",
-          "label": "Count",
+          "id": "Result",
+          "label": "Result",
           "type": "number"
         }
       ]
     }
   ],
-  "provider": "mongodb",
-  "runtimeDependencies": [
-    "mongodb"
-  ]
+  "provider": "",
+  "runtimeDependencies": []
 }
