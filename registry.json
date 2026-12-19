@@ -6,20 +6,20 @@
       "id": "zerofoil.randomly",
       "name": "Randomly",
       "version": "1.0.0",
-      "description": "Adds multiple random nodes for all kinds of use.",
+      "description": "",
       "author": "zerofoil",
       "license": "MIT",
       "tags": [
         "random"
       ],
       "arcApiVersion": 1,
-      "minArcStudioVersion": "2026.1.1.1",
-      "commit": "",
+      "minArcStudioVersion": "nightly.11",
+      "commit": "32890ce8f24a5aa694e95e62a21d0b28199ae36c090e02b2b6fe3b1292a79663",
       "path": "adapters/randomly/arc-plugin.json",
-      "sha256": "",
-      "runtimeSha256": "",
+      "sha256": "354d1ae822792eca30795e3a5c0b9297bdf247d8b0189c52b6c4be24f3018b9b",
+      "runtimeSha256": "013cad4920751201ed12c3a92b641d3660d785ca25466e32f53e7bf4e41b1dca",
       "nodeTypes": [
-        
+        "zerofoil.randomly.random"
       ],
       "permissions": [],
       "settingsSchema": [],
