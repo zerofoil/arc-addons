@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "kind": "host-adapter",
+      "id": "zerofoil.randomly",
+      "name": "Randomly",
+      "version": "1.0.0",
+      "description": "Adds multiple random nodes for all kinds of use.",
+      "author": "zerofoil",
+      "license": "MIT",
+      "tags": [
+        "random"
+      ],
+      "arcApiVersion": 1,
+      "minArcStudioVersion": "2026.1.1.1",
+      "commit": "",
+      "path": "adapters/mongodb/arc-plugin.json",
+      "sha256": "",
+      "runtimeSha256": "",
+      "nodeTypes": [
+        
+      ],
+      "permissions": [],
+      "settingsSchema": [
+        {
+          "id": "host",
+          "label": "Host",
+          "type": "string",
+          "defaultValue": "127.0.0.1",
+          "required": true,
+          "group": "Connection"
+        },
+        {
+          "id": "port",
+          "label": "Port",
+          "type": "number",
+          "defaultValue": 27017,
+          "min": 1,
+          "max": 65535,
+          "group": "Connection"
+        },
+        {
+          "id": "database",
+          "label": "Default database",
+          "type": "string",
+          "required": true,
+          "group": "Connection"
+        },
+        {
+          "id": "username",
+          "label": "Username",
+          "type": "string",
+          "group": "Authentication"
+        },
+        {
+          "id": "password",
+          "label": "Password",
+          "type": "string",
+          "secret": true,
+          "group": "Authentication"
+        },
+        {
+          "id": "authSource",
+          "label": "Authentication database",
+          "type": "string",
+          "defaultValue": "admin",
+          "group": "Authentication"
+        },
+        {
+          "id": "srv",
+          "label": "Use DNS SRV (MongoDB Atlas)",
+          "type": "boolean",
+          "defaultValue": false,
+          "group": "Connection"
+        },
+        {
+          "id": "tls",
+          "label": "Use TLS",
+          "type": "boolean",
+          "defaultValue": true,
+          "group": "TLS"
+        },
+        {
+          "id": "replicaSet",
+          "label": "Replica set",
+          "type": "string",
+          "group": "Advanced"
+        },
+        {
+          "id": "serverSelectionTimeoutMS",
+          "label": "Server selection timeout (ms)",
+          "type": "number",
+          "defaultValue": 5000,
+          "min": 1000,
+          "max": 30000,
+          "group": "Advanced"
+        },
+        {
+          "id": "maxPoolSize",
+          "label": "Maximum connections",
+          "type": "number",
+          "defaultValue": 10,
+          "min": 1,
+          "max": 50,
+          "group": "Advanced"
+        }
+      ],
+      "thirdPartyNotices": [
+        {
+          "name": "MongoDB Node.js Driver",
+          "version": "7.10.1",
+          "license": "Apache-2.0",
+          "sourceUrl": "https://github.com/mongodb/node-mongodb-native/blob/main/LICENSE.md",
+          "notice": "MongoDB Node.js Driver is distributed under the Apache License 2.0."
+        }
+      ],
+      "runtimeDependencies": [
+        "mongodb"
+      ],
+      "npmDependencies": [],
+      "dependencyLockSha256": "",
+      "dependencyPackageCount": 0
+    }
+  ]
+}
