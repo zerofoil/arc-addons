@@ -4,7 +4,7 @@
   "id": "zerofoil.randomly",
   "name": "Randomly",
   "version": "1.0.0",
-  "minArcStudioVersion": "nightly.11",
+  "minArcStudioVersion": "2026.1.1-nightly.11",
   "description": "",
   "author": "zerofoil",
   "license": "MIT",
