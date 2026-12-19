@@ -15,9 +15,9 @@
   "sourceUrl": "https://github.com/zerofoil/arc-addons/tree/main/adapters/randomly",
   "runtime": {
     "module": "runtime.js",
-    "execute": "??",
-    "closeProject": "??",
-    "sha256": ""
+    "execute": "",
+    "closeProject": "",
+    "sha256": "013cad4920751201ed12c3a92b641d3660d785ca25466e32f53e7bf4e41b1dca"
   },
   "export": {
     "files": [
