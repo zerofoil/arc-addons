@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "host-adapter",
-  "id": "randomly",
+  "id": "zerofoil.randomly",
   "name": "Randomly",
   "version": "1.0.0",
   "minArcStudioVersion": "2026.1.1-nightly.11",
@@ -16,7 +16,6 @@
   "runtime": {
     "module": "runtime.js",
     "execute": "onExec",
-    "closeProject": "",
     "sha256": "8ed95ef1303912048b18c3bb837fa12951f59ba8a88af0cff99a55747212da67"
   },
   "export": {
@@ -46,7 +45,7 @@
   "settingsSchema": [],
   "nodes": [
     {
-      "type": "zerofoil-randomly.random",
+      "type": "zerofoil.randomly.random",
       "requiredPermission": "",
       "label": "Random Integer",
       "category": "Randomly",
