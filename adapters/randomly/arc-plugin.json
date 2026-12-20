@@ -16,7 +16,7 @@
   "runtime": {
     "module": "runtime.js",
     "execute": "onExec",
-    "sha256": "69d5a777d996971b4e0ddb20732bcde61c3486fddac0619c880a05a9bab2a0c9"
+    "sha256": "52bfbf68ed7dd1f06560e4a5d3f65e492dfc956f36c3b9a934bb8fc8478ab38b"
   },
   "export": {
     "files": [
@@ -77,7 +77,7 @@
           "type": "exec"
         },
         {
-          "id": "Result",
+          "id": "result",
           "label": "Result",
           "type": "number"
         }
