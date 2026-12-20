@@ -46,7 +46,7 @@
   "settingsSchema": [],
   "nodes": [
     {
-      "type": "zerofoil.randomly.random",
+      "type": "zerofoil-randomly.random",
       "requiredPermission": "",
       "label": "Random Integer",
       "category": "Randomly",
