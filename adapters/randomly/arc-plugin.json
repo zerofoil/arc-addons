@@ -16,7 +16,7 @@
   "runtime": {
     "module": "runtime.js",
     "execute": "onExec",
-    "closeProject": null,
+    "closeProject": "",
     "sha256": "8ed95ef1303912048b18c3bb837fa12951f59ba8a88af0cff99a55747212da67"
   },
   "export": {
@@ -46,7 +46,7 @@
   "settingsSchema": [],
   "nodes": [
     {
-      "type": "randomly.random",
+      "type": "zerofoil.randomly.random",
       "requiredPermission": "",
       "label": "Random Integer",
       "category": "Randomly",
