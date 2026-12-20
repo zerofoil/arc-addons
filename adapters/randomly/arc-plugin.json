@@ -37,7 +37,7 @@
   ],
   "permissions": [
     {
-      "id": "randomly.use",
+      "id": "zerofoil.randomly.use",
       "name": "Use",
       "description": "None"
     }
