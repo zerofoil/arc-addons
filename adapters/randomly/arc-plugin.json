@@ -16,7 +16,7 @@
   "runtime": {
     "module": "runtime.js",
     "execute": "onExec",
-    "sha256": "8ed95ef1303912048b18c3bb837fa12951f59ba8a88af0cff99a55747212da67"
+    "sha256": "69d5a777d996971b4e0ddb20732bcde61c3486fddac0619c880a05a9bab2a0c9"
   },
   "export": {
     "files": [
