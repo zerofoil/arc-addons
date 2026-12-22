@@ -16,7 +16,7 @@
   "runtime": {
     "module": "runtime.js",
     "execute": "onExec",
-    "sha256": "52bfbf68ed7dd1f06560e4a5d3f65e492dfc956f36c3b9a934bb8fc8478ab38b"
+    "sha256": "e1dc3b357b27a6e43691e02455b211e58bf385f2d8797a4cab1d1a0108e2ebed"
   },
   "export": {
     "files": [
@@ -45,12 +45,12 @@
   "settingsSchema": [],
   "nodes": [
     {
-      "type": "zerofoil.randomly.random",
+      "type": "zerofoil.randomly.int",
       "requiredPermission": "",
       "label": "Random Integer",
       "category": "Randomly",
-      "description": "Generates a random number within an interval.",
-      "color": "#676767",
+      "description": "Picks a number within an interval randomly using cryptography.",
+      "color": "#00ff00",
       "inputs": [
         {
           "id": "exec",
@@ -80,6 +80,231 @@
           "id": "result",
           "label": "Result",
           "type": "number"
+        }
+      ]
+    },
+    {
+      "type": "zerofoil.randomly.string",
+      "requiredPermission": "",
+      "label": "Random String",
+      "category": "Randomly",
+      "description": "Generates a string with specified length and charset randomly using cryptography.",
+      "color": "#00ff00",
+      "inputs": [
+        {
+          "id": "exec",
+          "label": "Exec",
+          "type": "exec"
+        },
+        {
+          "id": "length",
+          "label": "Length",
+          "type": "number",
+          "defaultValue": "1"
+        },
+        {
+          "id": "charset",
+          "label": "Charset",
+          "type": "string",
+          "defaultValue": ""
+        }
+      ],
+      "outputs": [
+        {
+          "id": "exec",
+          "label": "Exec",
+          "type": "exec"
+        },
+        {
+          "id": "result",
+          "label": "Result",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "type": "zerofoil.randomly.bool",
+      "requiredPermission": "",
+      "label": "Random Boolean",
+      "category": "Randomly",
+      "description": "Picks a boolean randomly using cryptography.",
+      "color": "#00ff00",
+      "inputs": [
+        {
+          "id": "exec",
+          "label": "Exec",
+          "type": "exec"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "exec",
+          "label": "Exec",
+          "type": "exec"
+        },
+        {
+          "id": "result",
+          "label": "Result",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "type": "zerofoil.randomly.arrayPick",
+      "requiredPermission": "",
+      "label": "Random Array Element",
+      "category": "Randomly",
+      "description": "Picks an element from the given array randomly using cryptography.",
+      "color": "#00ff00",
+      "inputs": [
+        {
+          "id": "exec",
+          "label": "Exec",
+          "type": "exec"
+        },
+        {
+          "id": "array",
+          "label": "Array",
+          "type": "object",
+          "defaultValue": []
+        }
+      ],
+      "outputs": [
+        {
+          "id": "exec",
+          "label": "Exec",
+          "type": "exec"
+        },
+        {
+          "id": "result",
+          "label": "Result",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "type": "zerofoil.randomly.arrayShuffle",
+      "requiredPermission": "",
+      "label": "Shuffle Array",
+      "category": "Randomly",
+      "description": "Shuffles an array randomly using cryptography.",
+      "color": "#00ff00",
+      "inputs": [
+        {
+          "id": "exec",
+          "label": "Exec",
+          "type": "exec"
+        },
+        {
+          "id": "array",
+          "label": "Array",
+          "type": "object",
+          "defaultValue": []
+        }
+      ],
+      "outputs": [
+        {
+          "id": "exec",
+          "label": "Exec",
+          "type": "exec"
+        },
+        {
+          "id": "result",
+          "label": "Result",
+          "type": "object"
+        }
+      ]
+    },
+    {
+      "type": "zerofoil.randomly.hex",
+      "requiredPermission": "",
+      "label": "Random Hex",
+      "category": "Randomly",
+      "description": "Generates a hex code randomly using cryptography.",
+      "color": "#00ff00",
+      "inputs": [
+        {
+          "id": "exec",
+          "label": "Exec",
+          "type": "exec"
+        },
+        {
+          "id": "length",
+          "label": "Length",
+          "type": "number",
+          "defaultValue": "1"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "exec",
+          "label": "Exec",
+          "type": "exec"
+        },
+        {
+          "id": "result",
+          "label": "Result",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "type": "zerofoil.randomly.base64",
+      "requiredPermission": "",
+      "label": "Random Hex",
+      "category": "Randomly",
+      "description": "Generates a base64 code randomly using cryptography.",
+      "color": "#00ff00",
+      "inputs": [
+        {
+          "id": "exec",
+          "label": "Exec",
+          "type": "exec"
+        },
+        {
+          "id": "length",
+          "label": "Length",
+          "type": "number",
+          "defaultValue": "1"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "exec",
+          "label": "Exec",
+          "type": "exec"
+        },
+        {
+          "id": "result",
+          "label": "Result",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "type": "zerofoil.randomly.uuid",
+      "requiredPermission": "",
+      "label": "Random Hex",
+      "category": "Randomly",
+      "description": "Generates UUIDv4 randomly using cryptography.",
+      "color": "#00ff00",
+      "inputs": [
+        {
+          "id": "exec",
+          "label": "Exec",
+          "type": "exec"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "exec",
+          "label": "Exec",
+          "type": "exec"
+        },
+        {
+          "id": "result",
+          "label": "Result",
+          "type": "string"
         }
       ]
     }
