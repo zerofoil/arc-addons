@@ -9,7 +9,7 @@ const pluginId = process.argv[2];
 if (!/^[a-z0-9][a-z0-9.-]{1,62}$/.test(pluginId || '')) throw new Error('Usage: node scripts/publish-adapter.mjs <plugin-id>');
 const commit = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: repoRoot, encoding: 'utf8' }).trim();
 if (!/^(?:[a-f0-9]{40}|[a-f0-9]{64})$/i.test(commit)) throw new Error('Could not read the plugin repository commit.');
-const adapterDirectory = pluginId.startsWith('zerofoil.') ? pluginId.slice(9) : pluginId;
+const adapterDirectory = pluginId.startsWith('arc.') ? pluginId.slice(4) : pluginId;
 const adapterPath = `adapters/${adapterDirectory}`;
 const manifestRelative = `${adapterPath}/arc-plugin.json`;
 const manifestBytes = fs.readFileSync(path.join(repoRoot, manifestRelative));

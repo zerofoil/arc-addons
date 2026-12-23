@@ -14,7 +14,7 @@
       ],
       "arcApiVersion": 1,
       "minArcStudioVersion": "2026.1.1-nightly.11",
-      "commit": "aad921649abab811395a6e7489193e1593fb41f1ccb3f3cff5979a5233065ca3",
+      "commit": "b19abd3a716ead94ba73a00b9f5026cbd2644c3529488b64a07363b3b1f5e283",
       "path": "adapters/zerofoil.randomly/arc-plugin.json",
       "sha256": "9561a0b4a63a2c6cad6169f3c934f521c18ddfa1ec7e7eb92e9dccdde72b5e29",
       "runtimeSha256": "641c3be18db62db60504f70f60c2f1d20a9f72b6c6d11dbc19f19b0a2def5813",
