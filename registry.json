@@ -14,9 +14,9 @@
       ],
       "arcApiVersion": 1,
       "minArcStudioVersion": "2026.1.1-nightly.11",
-      "commit": "45ed0623cc4d3e66387a7330fe1745095d2f6f5778d481abbbeb0b683ce71203",
+      "commit": "aad921649abab811395a6e7489193e1593fb41f1ccb3f3cff5979a5233065ca3",
       "path": "adapters/randomly/arc-plugin.json",
-      "sha256": "02e3e4a0e9fc2361612ce0488cf9170596e8e10777befbd7481592b589b7303c",
+      "sha256": "9561a0b4a63a2c6cad6169f3c934f521c18ddfa1ec7e7eb92e9dccdde72b5e29",
       "runtimeSha256": "641c3be18db62db60504f70f60c2f1d20a9f72b6c6d11dbc19f19b0a2def5813",
       "nodeTypes": [
         "zerofoil.randomly.int",
@@ -38,11 +38,11 @@
       "settingsSchema": [],
       "thirdPartyNotices": [
         {
-          "name": "r",
-          "version": "7.10.1",
-          "license": "Apache-2.0",
-          "sourceUrl": "https://github.com/.../LICENSE.md",
-          "notice": "y"
+          "name": "randomness-kit",
+          "version": "0.2.0",
+          "license": "MIT",
+          "sourceUrl": "https://github.com/taylorhakes/randomness-kit/blob/main/LICENSE",
+          "notice": "Small, dependency-free, secure-by-default randomness utilities for JavaScript and TypeScript."
         }
       ],
       "runtimeDependencies": [],
