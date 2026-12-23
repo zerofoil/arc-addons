@@ -14,9 +14,9 @@
       ],
       "arcApiVersion": 1,
       "minArcStudioVersion": "2026.1.1-nightly.11",
-      "commit": "bf226ee060ec70b12959f447488ec210da7f2d3778d7ad435546b0a029ac6fa6",
+      "commit": "45ed0623cc4d3e66387a7330fe1745095d2f6f5778d481abbbeb0b683ce71203",
       "path": "adapters/randomly/arc-plugin.json",
-      "sha256": "a59f14dbe50c7506f546f291ca741deeff72a2fbdd9e686bda0d132c04512064",
+      "sha256": "02e3e4a0e9fc2361612ce0488cf9170596e8e10777befbd7481592b589b7303c",
       "runtimeSha256": "641c3be18db62db60504f70f60c2f1d20a9f72b6c6d11dbc19f19b0a2def5813",
       "nodeTypes": [
         "zerofoil.randomly.int",
