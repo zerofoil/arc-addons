@@ -28,11 +28,11 @@
   },
   "thirdPartyNotices": [
     {
-      "name": "r",
-      "version": "7.10.1",
-      "license": "Apache-2.0",
-      "sourceUrl": "https://github.com/.../LICENSE.md",
-      "notice": "y"
+      "name": "randomness-kit",
+      "version": "0.2.0",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/taylorhakes/randomness-kit/blob/main/LICENSE",
+      "notice": "Small, dependency-free, secure-by-default randomness utilities for JavaScript and TypeScript."
     }
   ],
   "permissions": [
