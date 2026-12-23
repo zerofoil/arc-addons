@@ -5,7 +5,7 @@
       "kind": "host-adapter",
       "id": "zerofoil.randomly",
       "name": "Randomly",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "",
       "author": "zerofoil",
       "license": "MIT",
@@ -14,9 +14,9 @@
       ],
       "arcApiVersion": 1,
       "minArcStudioVersion": "2026.1.1-nightly.11",
-      "commit": "bfc185754fa8576b961b1768a31214a7b3e447c03562c29562f0e1d3f4940f3c",
+      "commit": "34b640d37981f66874da1ecc9d25777b2abd069a2aadf87496fd2cc50e29c881",
       "path": "adapters/zerofoil.randomly/arc-plugin.json",
-      "sha256": "09b45e24a3b90b604411f9c76342645779e4894431846e7a4dd519d8983bcc4f",
+      "sha256": "c1a62171cd3cc869ead702a865c69f0b65f54c25db24a60fdb7ccc511e77ffa1",
       "runtimeSha256": "641c3be18db62db60504f70f60c2f1d20a9f72b6c6d11dbc19f19b0a2def5813",
       "nodeTypes": [
         "zerofoil.randomly.int",
@@ -52,7 +52,7 @@
           "version": "0.2.0"
         }
       ],
-      "dependencyLockSha256": "6234cfb1604be3df64aa7d03f79cfe21185ef68252c3fd26280df21c7acb0c9b",
+      "dependencyLockSha256": "1f76e86dd5632b80bae144ab14748847b0278c63adb42b3558a3579a1710b104",
       "dependencyPackageCount": 1
     }
   ]
