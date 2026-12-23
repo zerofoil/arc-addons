@@ -14,12 +14,19 @@
       ],
       "arcApiVersion": 1,
       "minArcStudioVersion": "2026.1.1-nightly.11",
-      "commit": "67161058d7e28a773d3aad87fe328885d152a3ffa1b4450612535d41565b1522",
+      "commit": "bf226ee060ec70b12959f447488ec210da7f2d3778d7ad435546b0a029ac6fa6",
       "path": "adapters/randomly/arc-plugin.json",
-      "sha256": "0ca43da8954efed5a8f158d795a488f2dc2900127cf7d51b6eff44b84dc08690",
-      "runtimeSha256": "52bfbf68ed7dd1f06560e4a5d3f65e492dfc956f36c3b9a934bb8fc8478ab38b",
+      "sha256": "a59f14dbe50c7506f546f291ca741deeff72a2fbdd9e686bda0d132c04512064",
+      "runtimeSha256": "641c3be18db62db60504f70f60c2f1d20a9f72b6c6d11dbc19f19b0a2def5813",
       "nodeTypes": [
-        "zerofoil.randomly.random"
+        "zerofoil.randomly.int",
+        "zerofoil.randomly.string",
+        "zerofoil.randomly.bool",
+        "zerofoil.randomly.arrayPick",
+        "zerofoil.randomly.arrayShuffle",
+        "zerofoil.randomly.hex",
+        "zerofoil.randomly.base64",
+        "zerofoil.randomly.uuid"
       ],
       "permissions": [
         {
@@ -39,9 +46,14 @@
         }
       ],
       "runtimeDependencies": [],
-      "npmDependencies": [],
-      "dependencyLockSha256": "",
-      "dependencyPackageCount": 0
+      "npmDependencies": [
+        {
+          "name": "randomness-kit",
+          "version": "0.2.0"
+        }
+      ],
+      "dependencyLockSha256": "6234cfb1604be3df64aa7d03f79cfe21185ef68252c3fd26280df21c7acb0c9b",
+      "dependencyPackageCount": 1
     }
   ]
 }

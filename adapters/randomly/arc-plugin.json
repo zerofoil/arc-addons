@@ -251,7 +251,7 @@
     {
       "type": "zerofoil.randomly.base64",
       "requiredPermission": "",
-      "label": "Random Hex",
+      "label": "Random Base64",
       "category": "Randomly",
       "description": "Generates a base64 code randomly using cryptography.",
       "color": "#00ff00",
@@ -284,7 +284,7 @@
     {
       "type": "zerofoil.randomly.uuid",
       "requiredPermission": "",
-      "label": "Random Hex",
+      "label": "Random UUIDv4",
       "category": "Randomly",
       "description": "Generates UUIDv4 randomly using cryptography.",
       "color": "#00ff00",
