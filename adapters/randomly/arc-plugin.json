@@ -16,7 +16,7 @@
   "runtime": {
     "module": "runtime.js",
     "execute": "onExec",
-    "sha256": "e1dc3b357b27a6e43691e02455b211e58bf385f2d8797a4cab1d1a0108e2ebed"
+    "sha256": "641c3be18db62db60504f70f60c2f1d20a9f72b6c6d11dbc19f19b0a2def5813"
   },
   "export": {
     "files": [
@@ -310,5 +310,8 @@
     }
   ],
   "provider": "",
-  "runtimeDependencies": []
+  "runtimeDependencies": [],
+  "npmDependencies": {
+    "randomness-kit": "0.2.0"
+  }
 }

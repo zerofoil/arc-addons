@@ -1,4 +1,4 @@
-import { random } from "./randomness-kit/index.ts";
+import { random } from "randomness-kit";
 const rng = random();
 
 export async function onExec(nodeType, input, config) {
