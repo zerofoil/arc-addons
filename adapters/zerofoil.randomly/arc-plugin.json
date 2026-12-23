@@ -165,7 +165,7 @@
         {
           "id": "array",
           "label": "Array",
-          "type": "object",
+          "type": "array",
           "defaultValue": []
         }
       ],
@@ -198,7 +198,7 @@
         {
           "id": "array",
           "label": "Array",
-          "type": "object",
+          "type": "array",
           "defaultValue": []
         }
       ],
@@ -211,7 +211,7 @@
         {
           "id": "result",
           "label": "Result",
-          "type": "object"
+          "type": "array"
         }
       ]
     },
