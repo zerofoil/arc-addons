@@ -311,7 +311,10 @@
   ],
   "provider": "",
   "runtimeDependencies": [],
-  "npmDependencies": {
-    "randomness-kit": "0.2.0"
-  }
+  "npmDependencies": [
+    {
+      "name": "randomness-kit",
+      "version": "0.2.0"
+    }
+  ]
 }
